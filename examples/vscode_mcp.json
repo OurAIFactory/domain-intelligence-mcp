@@ -1,0 +1,1 @@
+{ "servers": { "domain-intelligence": { "type": "http", "url": "https://domainintelligence.mooninc.ai/mcp" } } }
