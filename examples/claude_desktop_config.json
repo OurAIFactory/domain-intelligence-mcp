@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "domain-intelligence": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://domainintelligence.mooninc.ai/mcp"]
+    }
+  }
+}
